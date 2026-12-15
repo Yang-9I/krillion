@@ -45,7 +45,7 @@ function App() {
           <ul>
             {results.map((result, index) => (
               <li key={index}>
-                {prompts[index].text}: <strong>{result.input}</strong> →{" "}
+                {prompts[index].text}: <strong>{result.input || "–"}</strong> →{" "}
                 {result.valid
                   ? `${result.rarity} (+${result.points})`
                   : "ungültig (0)"}

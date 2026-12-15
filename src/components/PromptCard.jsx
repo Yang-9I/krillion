@@ -1,4 +1,7 @@
 import { useState } from "react";
+import Timer from "./Timer";
+
+const TIME_PER_PROMPT = 25;
 
 function PromptCard({ prompt, onSubmit }) {
   const [input, setInput] = useState("");
@@ -9,10 +12,14 @@ function PromptCard({ prompt, onSubmit }) {
     onSubmit(input);
     setInput("");
   }
+  function handleTimeUp() {
+  onSubmit(input);
+}
 
   return (
     <section className="prompt-card">
       <h2>{prompt.text}</h2>
+      <Timer seconds={TIME_PER_PROMPT} onTimeUp={handleTimeUp} />
       <form onSubmit={handleSubmit}>
         <input
           type="text"
