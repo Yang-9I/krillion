@@ -1,0 +1,29 @@
+{
+  "prompts": [
+    {
+      "id": "1",
+      "text": "Nenne ein Land in Afrika",
+      "answers": [
+        { "text": "Nigeria", "rarity": "common", "aliases": [] },
+        { "text": "Kenia", "rarity": "common", "aliases": ["Kenya"] },
+        { "text": "Marokko", "rarity": "uncommon", "aliases": [] },
+        { "text": "Botswana", "rarity": "rare", "aliases": [] },
+        { "text": "Burkina Faso", "rarity": "epic", "aliases": [] },
+        { "text": "Eswatini", "rarity": "krillion", "aliases": ["Swasiland"] }
+      ]
+    },
+    {
+      "id": "2",
+      "text": "Nenne eine Automarke",
+      "answers": [
+        { "text": "BMW", "rarity": "common", "aliases": [] },
+        { "text": "VW", "rarity": "common", "aliases": ["Volkswagen"] },
+        { "text": "Skoda", "rarity": "uncommon", "aliases": [] },
+        { "text": "Lada", "rarity": "rare", "aliases": [] },
+        { "text": "Koenigsegg", "rarity": "epic", "aliases": [] },
+        { "text": "Rimac", "rarity": "krillion", "aliases": [] }
+      ]
+    }
+  ],
+  "highscores": []
+}
