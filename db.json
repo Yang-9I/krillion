@@ -23,6 +23,11 @@
         { "text": "Koenigsegg", "rarity": "epic", "aliases": [] },
         { "text": "Rimac", "rarity": "krillion", "aliases": [] }
       ]
+    },
+    {
+    "id": "99",
+    "text": "Test zum Löschen",
+    "answers": [{ "text": "Test", "rarity": "common", "aliases": [] }]
     }
   ],
   "highscores": []

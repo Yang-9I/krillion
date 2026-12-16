@@ -3,6 +3,7 @@ import HomePage from "./pages/HomePage";
 import GamePage from "./pages/GamePage";
 import HighscorePage from "./pages/HighscorePage";
 import "./App.css";
+import AdminPage from "./pages/AdminPage";
 
 function App() {
   return (
