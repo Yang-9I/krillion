@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { deletePrompt, getPrompts } from "../services/api";
+import { Link } from "react-router";
 
 function AdminPage() {
   const [prompts, setPrompts] = useState([]);
@@ -32,6 +33,8 @@ function AdminPage() {
     <section>
       <h2>Admin: Prompts verwalten</h2>
 
+      <Link to="/admin/new">+ Neuer Prompt</Link>
+
       <table>
         <thead>
           <tr>
@@ -46,6 +49,7 @@ function AdminPage() {
               <td>{prompt.text}</td>
               <td>{prompt.answers.length}</td>
               <td>
+                <Link to={`/admin/edit/${prompt.id}`}>Bearbeiten</Link>
                 <button onClick={() => handleDelete(prompt)}>Löschen</button>
               </td>
             </tr>
