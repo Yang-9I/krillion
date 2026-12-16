@@ -1,60 +1,30 @@
-import { useEffect, useState } from "react";
-import { getPrompts } from "./services/api";
-import { scoreAnswer } from "./utils/scoring";
-import PromptCard from "./components/PromptCard";
+import { NavLink, Route, Routes } from "react-router";
+import HomePage from "./pages/HomePage";
+import GamePage from "./pages/GamePage";
+import HighscorePage from "./pages/HighscorePage";
 import "./App.css";
 
 function App() {
-  const [prompts, setPrompts] = useState([]);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState(null);
-  const [results, setResults] = useState([]);
-
-  useEffect(() => {
-    getPrompts()
-      .then((data) => setPrompts(data))
-      .catch((err) => setError(err.message))
-      .finally(() => setLoading(false));
-  }, []);
-
-  const currentPrompt = prompts[results.length];
-  const totalPoints = results.reduce((sum, result) => sum + result.points, 0);
-
-  function handleAnswer(input) {
-    const result = scoreAnswer(currentPrompt, input);
-    setResults([...results, result]);
-  }
-
-  if (loading) return <p>Lade Fragen...</p>;
-  if (error) return <p>Fehler: {error}</p>;
-
   return (
-    <main>
-      <h1>Krillion</h1>
-      <p>Finde die seltenste Antwort.</p>
+    <>
+      <header>
+        <h1>Krillion</h1>
+        <nav>
+          <NavLink to="/">Start</NavLink>
+          <NavLink to="/play">Spielen</NavLink>
+          <NavLink to="/highscores">Highscores</NavLink>
+        </nav>
+      </header>
 
-      {currentPrompt ? (
-        <PromptCard
-          key={currentPrompt.id}
-          prompt={currentPrompt}
-          onSubmit={handleAnswer}
-        />
-      ) : (
-        <section>
-          <h2>Fertig! {totalPoints} Punkte</h2>
-          <ul>
-            {results.map((result, index) => (
-              <li key={index}>
-                {prompts[index].text}: <strong>{result.input || "–"}</strong> →{" "}
-                {result.valid
-                  ? `${result.rarity} (+${result.points})`
-                  : "ungültig (0)"}
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
-    </main>
+      <main>
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="/play" element={<GamePage />} />
+          <Route path="/highscores" element={<HighscorePage />} />
+          <Route path="*" element={<p>Seite nicht gefunden.</p>} />
+        </Routes>
+      </main>
+    </>
   );
 }
 
