@@ -3,6 +3,7 @@ import { Link } from "react-router";
 import { getPrompts } from "../services/api";
 import { scoreAnswer } from "../utils/scoring";
 import PromptCard from "../components/PromptCard";
+import SaveScoreForm from "../components/SaveScoreForm";
 
 function GamePage() {
   const [prompts, setPrompts] = useState([]);
@@ -51,6 +52,7 @@ function GamePage() {
           </li>
         ))}
       </ul>
+      <SaveScoreForm points={totalPoints} />
       <Link to="/">Zurück zum Start</Link>
     </section>
   );
