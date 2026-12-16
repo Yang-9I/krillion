@@ -5,11 +5,16 @@
       "text": "Nenne ein Land in Afrika",
       "answers": [
         { "text": "Nigeria", "rarity": "common", "aliases": [] },
+        { "text": "Ägypten", "rarity": "common", "aliases": ["Aegypten"] },
         { "text": "Kenia", "rarity": "common", "aliases": ["Kenya"] },
+        { "text": "Südafrika", "rarity": "common", "aliases": ["Suedafrika"] },
         { "text": "Marokko", "rarity": "uncommon", "aliases": [] },
+        { "text": "Ghana", "rarity": "uncommon", "aliases": [] },
         { "text": "Botswana", "rarity": "rare", "aliases": [] },
+        { "text": "Namibia", "rarity": "rare", "aliases": [] },
         { "text": "Burkina Faso", "rarity": "epic", "aliases": [] },
-        { "text": "Eswatini", "rarity": "krillion", "aliases": ["Swasiland"] }
+        { "text": "Eswatini", "rarity": "krillion", "aliases": ["Swasiland"] },
+        { "text": "Dschibuti", "rarity": "krillion", "aliases": ["Djibouti"] }
       ]
     },
     {
@@ -18,16 +23,140 @@
       "answers": [
         { "text": "BMW", "rarity": "common", "aliases": [] },
         { "text": "VW", "rarity": "common", "aliases": ["Volkswagen"] },
+        { "text": "Audi", "rarity": "common", "aliases": [] },
+        { "text": "Mercedes", "rarity": "common", "aliases": ["Mercedes-Benz"] },
         { "text": "Skoda", "rarity": "uncommon", "aliases": [] },
+        { "text": "Ferrari", "rarity": "uncommon", "aliases": [] },
         { "text": "Lada", "rarity": "rare", "aliases": [] },
+        { "text": "Dacia", "rarity": "rare", "aliases": [] },
         { "text": "Koenigsegg", "rarity": "epic", "aliases": [] },
+        { "text": "Pagani", "rarity": "epic", "aliases": [] },
         { "text": "Rimac", "rarity": "krillion", "aliases": [] }
       ]
     },
     {
-    "id": "99",
-    "text": "Test zum Löschen",
-    "answers": [{ "text": "Test", "rarity": "common", "aliases": [] }]
+      "id": "3",
+      "text": "Nenne ein Tier mit vier Beinen",
+      "answers": [
+        { "text": "Hund", "rarity": "common", "aliases": [] },
+        { "text": "Katze", "rarity": "common", "aliases": [] },
+        { "text": "Pferd", "rarity": "common", "aliases": [] },
+        { "text": "Kuh", "rarity": "common", "aliases": [] },
+        { "text": "Elefant", "rarity": "uncommon", "aliases": [] },
+        { "text": "Giraffe", "rarity": "uncommon", "aliases": [] },
+        { "text": "Nashorn", "rarity": "rare", "aliases": ["Rhinozeros"] },
+        { "text": "Gürteltier", "rarity": "rare", "aliases": ["Guerteltier"] },
+        { "text": "Okapi", "rarity": "epic", "aliases": [] },
+        { "text": "Erdferkel", "rarity": "krillion", "aliases": [] }
+      ]
+    },
+    {
+      "id": "4",
+      "text": "Nenne eine Frucht",
+      "answers": [
+        { "text": "Apfel", "rarity": "common", "aliases": [] },
+        { "text": "Banane", "rarity": "common", "aliases": [] },
+        { "text": "Erdbeere", "rarity": "common", "aliases": [] },
+        { "text": "Kiwi", "rarity": "uncommon", "aliases": [] },
+        { "text": "Mango", "rarity": "uncommon", "aliases": [] },
+        { "text": "Granatapfel", "rarity": "rare", "aliases": [] },
+        { "text": "Litschi", "rarity": "rare", "aliases": ["Lychee"] },
+        { "text": "Kaki", "rarity": "epic", "aliases": [] },
+        { "text": "Durian", "rarity": "krillion", "aliases": [] },
+        { "text": "Rambutan", "rarity": "krillion", "aliases": [] }
+      ]
+    },
+    {
+      "id": "5",
+      "text": "Nenne einen Schweizer Kanton",
+      "answers": [
+        { "text": "Zürich", "rarity": "common", "aliases": ["Zuerich"] },
+        { "text": "Bern", "rarity": "common", "aliases": [] },
+        { "text": "Luzern", "rarity": "uncommon", "aliases": [] },
+        { "text": "Aargau", "rarity": "uncommon", "aliases": [] },
+        { "text": "Thurgau", "rarity": "rare", "aliases": [] },
+        { "text": "Schaffhausen", "rarity": "rare", "aliases": [] },
+        { "text": "Glarus", "rarity": "epic", "aliases": [] },
+        { "text": "Nidwalden", "rarity": "epic", "aliases": [] },
+        { "text": "Appenzell Innerrhoden", "rarity": "krillion", "aliases": [] }
+      ]
+    },
+    {
+      "id": "6",
+      "text": "Nenne eine Programmiersprache",
+      "answers": [
+        { "text": "JavaScript", "rarity": "common", "aliases": ["JS"] },
+        { "text": "Python", "rarity": "common", "aliases": [] },
+        { "text": "Java", "rarity": "common", "aliases": [] },
+        { "text": "C#", "rarity": "uncommon", "aliases": ["C Sharp"] },
+        { "text": "PHP", "rarity": "uncommon", "aliases": [] },
+        { "text": "Rust", "rarity": "rare", "aliases": [] },
+        { "text": "Go", "rarity": "rare", "aliases": ["Golang"] },
+        { "text": "Kotlin", "rarity": "rare", "aliases": [] },
+        { "text": "Haskell", "rarity": "epic", "aliases": [] },
+        { "text": "COBOL", "rarity": "epic", "aliases": [] },
+        { "text": "Zig", "rarity": "krillion", "aliases": [] }
+      ]
+    },
+    {
+      "id": "7",
+      "text": "Nenne eine Farbe",
+      "answers": [
+        { "text": "Rot", "rarity": "common", "aliases": [] },
+        { "text": "Blau", "rarity": "common", "aliases": [] },
+        { "text": "Grün", "rarity": "common", "aliases": ["Gruen"] },
+        { "text": "Lila", "rarity": "uncommon", "aliases": ["Violett"] },
+        { "text": "Türkis", "rarity": "rare", "aliases": ["Tuerkis"] },
+        { "text": "Magenta", "rarity": "rare", "aliases": [] },
+        { "text": "Ocker", "rarity": "epic", "aliases": [] },
+        { "text": "Zinnober", "rarity": "krillion", "aliases": [] }
+      ]
+    },
+    {
+      "id": "8",
+      "text": "Nenne eine Sportart",
+      "answers": [
+        { "text": "Fussball", "rarity": "common", "aliases": [] },
+        { "text": "Tennis", "rarity": "common", "aliases": [] },
+        { "text": "Eishockey", "rarity": "uncommon", "aliases": [] },
+        { "text": "Volleyball", "rarity": "uncommon", "aliases": [] },
+        { "text": "Curling", "rarity": "rare", "aliases": [] },
+        { "text": "Fechten", "rarity": "rare", "aliases": [] },
+        { "text": "Schwingen", "rarity": "epic", "aliases": [] },
+        { "text": "Hornussen", "rarity": "krillion", "aliases": [] }
+      ]
+    },
+    {
+      "id": "9",
+      "text": "Nenne ein Musikinstrument",
+      "answers": [
+        { "text": "Gitarre", "rarity": "common", "aliases": [] },
+        { "text": "Klavier", "rarity": "common", "aliases": ["Piano"] },
+        { "text": "Schlagzeug", "rarity": "uncommon", "aliases": [] },
+        { "text": "Geige", "rarity": "uncommon", "aliases": ["Violine"] },
+        { "text": "Saxophon", "rarity": "rare", "aliases": ["Saxofon"] },
+        { "text": "Harfe", "rarity": "rare", "aliases": [] },
+        { "text": "Alphorn", "rarity": "epic", "aliases": [] },
+        { "text": "Hackbrett", "rarity": "krillion", "aliases": [] },
+        { "text": "Theremin", "rarity": "krillion", "aliases": [] }
+      ]
+    },
+    {
+      "id": "10",
+      "text": "Nenne eine europäische Hauptstadt",
+      "answers": [
+        { "text": "Paris", "rarity": "common", "aliases": [] },
+        { "text": "Berlin", "rarity": "common", "aliases": [] },
+        { "text": "Rom", "rarity": "common", "aliases": [] },
+        { "text": "Madrid", "rarity": "uncommon", "aliases": [] },
+        { "text": "Wien", "rarity": "uncommon", "aliases": [] },
+        { "text": "Bern", "rarity": "uncommon", "aliases": [] },
+        { "text": "Ljubljana", "rarity": "rare", "aliases": [] },
+        { "text": "Vaduz", "rarity": "epic", "aliases": [] },
+        { "text": "Valletta", "rarity": "epic", "aliases": [] },
+        { "text": "Andorra la Vella", "rarity": "krillion", "aliases": [] },
+        { "text": "Chisinau", "rarity": "krillion", "aliases": [] }
+      ]
     }
   ],
   "highscores": []

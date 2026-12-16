@@ -5,8 +5,10 @@ import { scoreAnswer } from "../utils/scoring";
 import PromptCard from "../components/PromptCard";
 import AnswerFeedback from "../components/AnswerFeedback";
 import SaveScoreForm from "../components/SaveScoreForm";
+import { shuffle } from "../utils/shuffle";
 
 const FEEDBACK_DURATION = 1500;
+const PROMPTS_PER_GAME = 7;
 
 function GamePage() {
   const [prompts, setPrompts] = useState([]);
@@ -17,7 +19,7 @@ function GamePage() {
 
   useEffect(() => {
     getPrompts()
-      .then((data) => setPrompts(data))
+      .then((data) => setPrompts(shuffle(data).slice(0, PROMPTS_PER_GAME)))
       .catch((err) => setError(err.message))
       .finally(() => setLoading(false));
   }, []);
