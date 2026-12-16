@@ -191,3 +191,18 @@ form label {
     border-bottom: 1px solid var(--surface-border);
   }
 }
+/* ----- Tippfehler-Vorschlag ----- */
+
+.suggestion {
+  margin-top: 1rem;
+}
+
+.suggestion p {
+  font-size: 1.2rem;
+}
+
+.suggestion__actions {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}

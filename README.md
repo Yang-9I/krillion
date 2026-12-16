@@ -1,16 +1,87 @@
-# React + Vite
+# Krillion
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Ein Quizspiel mit React, bei dem nicht die richtige, sondern die **seltenste** Antwort gewinnt. Inspiriert vom Browserspiel Krillion.
 
-Currently, two official plugins are available:
+Projektarbeit im ÜK 294 (Frontend einer interaktiven Webapplikation realisieren), WISS.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Spielprinzip
 
-## React Compiler
+- Pro Spiel gibt es 7 zufällige Prompts, z.B. "Nenne ein Land in Afrika".
+- Für jeden Prompt hat man 25 Sekunden Zeit.
+- Jede gültige Antwort hat eine festgelegte Seltenheitsstufe:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| Stufe    | Punkte |
+| -------- | ------ |
+| common   | 10     |
+| uncommon | 25     |
+| rare     | 50     |
+| epic     | 75     |
+| krillion | 100    |
 
-## Expanding the ESLint configuration
+- Ungültige Antworten geben 0 Punkte. Am Ende kann man seinen Highscore speichern.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Funktionen
+
+- Spiel mit Timer, Bewertung und Feedback nach jeder Antwort
+- Highscore-Liste (Top 10)
+- Admin-Bereich: Prompts und Antworten erstellen, bearbeiten und löschen (CRUD)
+- Eingaben werden normalisiert (Gross-/Kleinschreibung, Leerzeichen, Akzente), Aliases erlauben alternative Schreibweisen
+- Responsive Design
+
+## Technologien
+
+- React 19 mit Vite
+- React Router (Client-Side Routing)
+- json-server als REST-API
+- ESLint
+
+## Installation und Start
+
+Voraussetzung: Node.js ist installiert.
+
+```bash
+npm install
+```
+
+Backend starten (Terminal 1):
+
+```bash
+npm run server
+```
+
+Frontend starten (Terminal 2):
+
+```bash
+npm run dev
+```
+
+Die App läuft dann auf http://localhost:5173, die API auf http://localhost:3001.
+
+## Projektstruktur
+
+```
+src/
+├── components/   Wiederverwendbare Komponenten (PromptCard, Timer, AnswerFeedback, SaveScoreForm)
+├── pages/        Seiten pro Route (Home, Game, Highscore, Admin, PromptForm)
+├── services/     API-Aufrufe (api.js)
+├── utils/        Reine Hilfsfunktionen (scoring.js, shuffle.js)
+├── App.jsx       Layout und Routing
+└── main.jsx      Einstiegspunkt
+db.json           Daten für json-server
+```
+
+## API-Endpoints
+
+| Methode | Endpoint     | Beschreibung        |
+| ------- | ------------ | ------------------- |
+| GET     | /prompts     | Alle Prompts        |
+| GET     | /prompts/:id | Ein Prompt          |
+| POST    | /prompts     | Prompt erstellen    |
+| PUT     | /prompts/:id | Prompt ersetzen     |
+| DELETE  | /prompts/:id | Prompt löschen      |
+| GET     | /highscores  | Alle Highscores     |
+| POST    | /highscores  | Highscore speichern |
+
+## Autor
+
+Nicolas Schmid, IFZK-2524-017
